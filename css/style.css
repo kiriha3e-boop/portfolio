@@ -11,32 +11,41 @@
 }
 
 html {
-    background: #bbdcce;
+    background: #c9e5d9;
     overflow-x: hidden;
     scroll-behavior: smooth;
 }
 
 body {
+    background-image: url(../img/にゅー背景格子.png);
+    background-repeat: repeat;
+    background-size: 30px 30px;
     color: #6b3220;
+    position: relative;
+    z-index: 0;
 }
 a {
     color: #6b3220;
 }
 
 h2 {
-    font-family: "Bodoni Moda", serif;
+    font-family: "Playfair Display", serif;
     border-bottom: 2px solid #695448;
     margin-bottom: 20px;
     font-size: 50px;
 }
 h3 {
     font-size: 40px;
-    font-family: "Bodoni Moda", serif;
+    font-family: "Playfair Display", serif;
+}
+
+small {
+    font-family: "DotGothic16", serif;
 }
 
 .top-link {
     font-size: 20px;
-    font-family: "Bodoni Moda", serif;
+    font-family: "Playfair Display", serif;
     font-weight: bold;
     padding: 10px 0 0 20px;
 }
@@ -113,7 +122,7 @@ h3 {
     inset: 0;
     pointer-events: none;
     overflow: hidden;
-    z-index: 0;
+    z-index: 1;
 }
 
 /* 降ってくる画像 */
@@ -145,7 +154,7 @@ h3 {
 .skill,
 footer {
     position: relative;
-    z-index: 1;
+    z-index: 2;
 }
 
 /* ここからハンバーガーメニュー//////////////////////////////////////////// */
@@ -235,24 +244,47 @@ footer {
     gap: 1em;
 }
 
+/* ナビゲーション：レトロゲーム風ボタン */
+
 .nav-item li a {
     display: flex;
     justify-content: center;
     align-items: center;
+
+    background: #fff9ef;
     color: #6b3220;
-    background-color: #fff9ef;
-    padding: 5px 20px;
-    border-radius: 50px;
-    font-family: "Bodoni Moda", serif;
-    font-weight: bold;
-    font-size: 20px;
+
+    border: 2px solid #6b3220;
+    box-shadow: 4px 4px 0 #6b3220;
+
+    padding: 10px 22px;
+
+    font-family: "DotGothic16", sans-serif;
+    font-weight: normal;
+    font-size: 18px;
+
+    border-radius: 5px;
+
+    transition: all 0.2s ease;
 }
 
+/* マウスを乗せたとき */
 .nav-item li a:hover {
-    background-color: #6b3220;
+    background: #6b3220;
     color: #fff9ef;
+
+    transform: translate(4px, 4px);
+    box-shadow: none;
 }
 
+/* 現在のページ */
+.nav-item li a.current {
+    background: #6b3220;
+    color: #fff9ef;
+
+    transform: translate(4px, 4px);
+    box-shadow: none;
+}
 /* TOPページ //////////////////////////////////////////////*/
 
 .top-inner {
@@ -265,7 +297,7 @@ footer {
 }
 
 .top-inner p {
-    font-family: "Bodoni Moda", serif;
+    font-family: "Playfair Display", serif;
     font-size: 20px;
     text-align: center;
     padding: 10px 0;
@@ -349,6 +381,7 @@ footer {
     max-width: 90%;
     height: auto;
     display: block;
+    margin: 0 auto;
 }
 
 /* workトップページ */
@@ -374,30 +407,44 @@ footer {
     min-width: 0;
 }
 
+.work-item h3 {
+    font-size: 30px;
+}
 /* 画像の外側 */
+
 .work-image {
     width: 100%;
     max-width: 450px;
     margin: 0 auto;
     aspect-ratio: 4 / 3;
-    padding: 30px;
-    background: #fff9ef;
-    border-radius: 20px;
+    position: relative;
     overflow: hidden;
+    border-radius: 12px;
+    position: relative;
+    z-index: 1;
 }
+
 /* 画像本体 */
 .work-image img {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    border-radius: 12px;
     display: block;
-    transition: transform 0.4s ease;
+    transition: opacity 0.4s ease;
 }
 
-/* ホバー時 */
-.work-image:hover img {
-    transform: scale(1.12);
+/* ホバー用画像 */
+.work-img-hover {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 2;
+    opacity: 0;
+}
+
+/* ホバー時に画像を切り替える */
+.work-image:hover .work-img-hover {
+    opacity: 1;
 }
 
 /* ホームアバウト↓ */
@@ -433,7 +480,7 @@ footer {
     font-size: 25px;
     border-bottom: 2px solid #695448;
     padding-bottom: 10px;
-    font-family: "Bodoni Moda", serif;
+    font-family: "Playfair Display", serif;
 }
 
 .name-p {
@@ -465,7 +512,7 @@ footer {
     padding: 10px 25px;
     font-size: 30px;
     border-radius: 15px;
-    font-family: "Bodoni Moda", serif;
+    font-family: "Playfair Display", serif;
     border: 1px solid #4a3026;
     transition: all 0.4s ease;
 }
@@ -499,25 +546,26 @@ footer {
     padding: 30px 0;
 }
 
-.skill-item {
+.skill-box .skill-item {
     display: flex;
     justify-content: space-between;
+    align-items: baseline;
     border-bottom: 2px solid #695448;
     margin: 20px 0;
     padding: 20px 0;
 }
-.skill-item p {
-    font-family: "Bodoni Moda", serif;
+.skill-box .skill-item p {
+    font-family: "Playfair Display", serif;
     font-size: 20px;
     font-weight: bold;
 }
 
 /* フッター */
 
-footer {
+.footer-inner {
     width: 100%;
     max-width: 1000px;
-    margin: 0 auto;
+    margin: 20px auto;
 }
 
 .footer-item {
@@ -531,10 +579,41 @@ small {
     display: block;
     text-align: center;
     margin: 30px 0 10px;
+    color: #fff9e9;
 }
 
+footer img {
+    display: block;
+    width: 20px;
+    margin: 0 auto;
+}
+
+.small {
+    padding: 30px 0;
+    background-color: #6b3220;
+}
+.small h2 {
+    color: #fff9e9;
+    border-style: none;
+    text-align: center;
+    font-size: 33px;
+}
+
+.small p {
+    color: #fff9e9;
+    text-align: center;
+}
 .email a {
-    color: #6b3220;
+    color: #fff9e9;
+    display: block;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.email img {
+    display: inline-block;
+    vertical-align: bottom;
+    width: 25px;
 }
 
 /* WORKSページ↓↓↓///////////////////////////////////////////// */
@@ -543,6 +622,8 @@ small {
     width: 90%;
     max-width: 1000px;
     margin: 0 auto;
+    position: relative;
+    z-index: 2;
 }
 
 .work-page .work-item {
@@ -568,7 +649,11 @@ small {
     margin: 0 auto 30px;
 }
 
-.work-item img {
+.work-data a:hover {
+    color: #c66b4e;
+}
+
+.work-page .work-item img {
     display: block;
     width: 100%;
     height: auto;
@@ -601,7 +686,7 @@ small {
 }
 
 .work-info p {
-    text-align: left;
+    text-align: center;
     line-height: 1.8;
 }
 
@@ -613,6 +698,8 @@ small {
     width: 90%;
     max-width: 1000px;
     margin: 0 auto;
+    position: relative;
+    z-index: 2;
 }
 .about-page-profile {
     display: flex;
@@ -652,10 +739,11 @@ small {
     border-top: none;
 }
 
-.skill-item {
+.about-page-skill .skill-item {
     display: flex;
     flex-direction: column;
     gap: 20px;
+    border-style: none;
 }
 .about-page-skill .skill-item {
     border-style: none;
@@ -667,6 +755,13 @@ small {
     border-bottom: 2px solid #695448;
     align-items: baseline;
 }
+
+.skill-contents p {
+    font-family: "Playfair Display", serif;
+    font-size: 20px;
+    font-weight: bold;
+}
+
 .about-page-skill .skill-title {
     font-size: 30px;
     margin-right: 20px;
@@ -678,6 +773,11 @@ small {
     background: #fff9e9;
     padding: 20px;
     border-radius: 15px;
+
+    font-family: sans-serif;
+    font-size: 16px;
+    font-weight: normal;
+    line-height: 1.8;
 }
 
 /* ここからマイストレングス////////////////////////// */
@@ -688,14 +788,15 @@ small {
 }
 
 .about-page-strength h3 {
-    font-family: "Bodoni Moda", serif;
+    font-family: "Playfair Display", serif;
     border-bottom: 2px solid #695448;
     border-top: none;
 }
 
 .strength-wrap h4 {
     font-size: 30px;
-    font-family: "Bodoni Moda", serif;
+    font-family: "Playfair Display", serif;
+    margin: 20px 0;
 }
 
 .strength-wrap h4 span {
@@ -706,6 +807,10 @@ small {
 .strength-text {
     width: 90%;
     margin: 0 auto;
+}
+.strength-text span {
+    font-size: 120%;
+    font-weight: bold;
 }
 
 .strength-item {
@@ -751,7 +856,7 @@ small {
 /* ここからバイオグラフィ////////////////////////// */
 
 .about-page-biography h3 {
-    font-family: "Bodoni Moda", serif;
+    font-family: "Playfair Display", serif;
     border-bottom: 2px solid #695448;
     border-top: none;
 }
@@ -790,6 +895,12 @@ small {
         display: block;
     }
 
+    .sp-header .top-link {
+        font-size: 15px;
+        display: block;
+        margin: 5px 0 20px;
+    }
+
     .pc-header {
         display: none;
     }
@@ -803,6 +914,39 @@ small {
 
     h3 {
         font-size: 20px;
+    }
+
+    /* インデックスページ */
+
+    .hero-content .hero-p1 {
+        margin-top: 20px;
+    }
+
+    .hero-content .hero-p2 {
+        font-size: 15px;
+    }
+
+    .home-about .profile-box {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .home-about .profile-item {
+        width: 100%;
+        text-align: center;
+    }
+
+    .home-about .profile-item img {
+        width: 70%;
+        display: block;
+        margin: 0 auto;
+    }
+
+    .home-about .profile-content {
+        width: 100%;
+        margin: 0 auto;
+        text-align: center;
     }
 
     /* WORK */
@@ -836,5 +980,64 @@ small {
     .bio-item {
         grid-template-columns: 1fr;
         gap: 10px;
+    }
+
+    .skill-box .skill-item {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+    }
+
+    /* ワークページ////////////////////// */
+    .work-item h3 {
+        font-size: 22px;
+    }
+    .work-item p {
+        font-size: 13px;
+    }
+
+    /* アバウトページ////////////////////// */
+    .about-page-profile .name-p {
+        font-size: 30px;
+    }
+
+    .about-page-profile .profile-box {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+    .about-page-profile .profile-item {
+        width: 100%;
+        text-align: center;
+    }
+    .about-page-profile .profile-item img {
+        width: 70%;
+        display: block;
+        margin: 0 auto;
+    }
+    .about-page-profile .profile-content {
+        width: 100%;
+        text-align: center;
+        margin: 0 auto;
+    }
+    .about-page-profile .name-p span {
+        font-size: 15px;
+        display: block;
+        margin: 0 auto;
+    }
+    .about-page-profile .profile-text {
+        text-align: center;
+        line-height: 1.8;
+    }
+
+    .in-my-work h4 {
+        font-size: 22px;
+    }
+    .in-my-work p {
+        font-size: 13px;
+    }
+    .in-my-work a {
+        font-size: 15px;
     }
 }

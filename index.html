@@ -11,8 +11,12 @@
             href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&display=swap"
             rel="stylesheet"
         />
+        <link href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+
 
         <link rel="stylesheet" href="css/style.css" />
+        <link rel="icon" href="img/favicon.ico">
         <script src="js/script.js" defer></script>
     </head>
 
@@ -29,7 +33,7 @@
             </div>
             <nav class="sp-nav">
                 <ul class="nav-item">
-                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="index.html" class="current">HOME</a></li>
                     <li><a href="works.html">WORKS</a></li>
                     <li><a href="about.html">ABOUT</a></li>
                 </ul>
@@ -40,7 +44,7 @@
             <nav class="pc-nav">
                 <ul class="nav-item">
                     <li>
-                        <a href="index.html">HOME</a>
+                        <a href="index.html"class="current">HOME</a>
                     </li>
                     <li>
                         <a href="works.html">WORKS</a>
@@ -55,7 +59,7 @@
         <main>
             <div class="top-inner">
                 <img
-                    src="img/モコモザイク-1.png"
+                    src="img/ぐらで2てすともこ.png"
                     alt="###"
                     class="white-shape shape-1"
                 />
@@ -69,27 +73,27 @@
                 </div>
 
                 <img
-                    src="img/モコモザイク-1.png"
+                    src="img/ぐらで2てすともこ.png"
                     alt="###"
                     class="white-shape shape-3"
                 />
 
                 <div class="hero-content">
-                    <p>Welcome to my portfolio!</p>
+                    <p class="hero-p1">Welcome to my portfolio!</p>
 
                     <div class="hero-image-wrap">
                         <picture>
                             <!-- ↓ＳＰ版ＴＯＰ -->
 
- <source
-            media="(max-width: 768px)"
-            srcset="img/spTOP仮.png"
-        />
+                            <source
+                                media="(max-width: 768px)"
+                                srcset="img/spTOpほぼ完成.webp"
+                            />
 
                             <!-- ↓ｐｃ版ＴＯＰ -->
 
                             <img
-                                src="img/どっと.png"
+                                src="img/ひーろほぼ完成.webp"
                                 alt="ごとうゆきのポートフォリオ"
                                 class="hero-image"
                             />
@@ -97,12 +101,8 @@
                     </div>
 
                     <p>Thank you for viewing my portfolio.</p>
-                    <p>
-                        Lorem ipsum dolor sit, amet consectetur adipisicing
-                        elit. Sed voluptatum velit fugit, hic laudantium
-                        similique autem reprehenderit voluptate itaque corrupti
-                        a enim, et deleniti dolorem obcaecati provident
-                        blanditiis ex ab!
+                    <p class="hero-p2">
+                        ときめきを大切に、誰かの想いに寄り添うデザインを。
                     </p>
                 </div>
             </div>
@@ -111,7 +111,7 @@
                 <h2 class="section-title">
                     <img
                         class="title-star"
-                        src="img/ほしドット-1.png"
+                        src="img/ただの星ドットグラデ.png"
                         alt="###"
                     />
                     Work
@@ -121,9 +121,12 @@
                         <a href="works.html#cafe"
                             ><div class="work-image">
                                 <img
-                                    src="img/新背景設定済はめ込み.png"
-                                    alt="カフェサイト"
-                                /></div
+                                    src="img/新背景設定済はめ込み.jpg"
+                                    alt="カフェサイト" class="work-img"
+                                />
+                                <img src="img/暗新背景設定済はめ込み.jpg" alt=""  class="work-img-hover">
+                                
+                                </div
                         ></a>
                         <p class="tag-b">自主制作</p>
                         <p class="tag-w">WEBサイト</p>
@@ -134,10 +137,14 @@
                         <a href="works.html#poster"
                             ><div class="work-image">
                                 <img
-                                    src="img/ポスター仮.png"
-                                    alt="アパレル店のイベントポスター"
-                                /></div
-                        ></a>
+                                    src="img/ポスター.jpg"
+                                    alt="アパレル店のイベントポスター" class="work-img"
+                                />
+                                <img src="img/暗ポスター.jpg" alt=""  class="work-img-hover">
+                                
+                                
+                                
+                                </div></a>
                         <p class="tag-b">自主制作</p>
                         <p class="tag-w">ポスター</p>
 
@@ -150,7 +157,7 @@
                 <h2 class="section-title">
                     <img
                         class="title-star"
-                        src="img/ほしドット-1.png"
+                        src="img/ただの星ドットグラデ.png"
                         alt="###"
                     />About
                 </h2>
@@ -165,12 +172,9 @@
                                 後藤　雪乃<span>GOTO YUKINO</span>
                             </p>
                             <p class="profile-text">
-                                Lorem ipsum, dolor sit amet consectetur
-                                adipisicing elit. Perferendis rem cupiditate
-                                voluptatum animi beatae pariatur ullam iusto.
-                                Expedita quod quisquam minus fuga obcaecati
-                                saepe excepturi illum iste ipsa provident.
-                                Voluptates!
+                                北海道生まれ。<br> 卒業後、接客業や事務職に従事。<br>
+                                さまざまな業務を経験する中で、丁寧さや相手の立場に立って考えることを大切にしてきました。
+                                <br>新しい分野への挑戦を機にWebデザインに興味を持ち、現在学習に取り組んでいます。
                             </p>
                             <a href="about.html">VIEW MORE…</a>
                         </div>
@@ -182,47 +186,62 @@
                 <h2 class="section-title">
                     <img
                         class="title-star"
-                        src="img/ほしドット-1.png"
+                        src="img/ただの星ドットグラデ.png"
                         alt="###"
                     />skill
                 </h2>
                 <div class="skill-box">
                     <div class="skill-item">
-                        <p>Design</p>
-                        <p>Illustrator / Photoshop</p>
+                        <div class="skill-inner-item">
+                            <p>Design</p>
+                        </div>
+                        <div class="skill-inner-item">
+                            <p>Illustrator / Photoshop</p>
+                        </div>
                     </div>
 
                     <div class="skill-item">
-                        <p>Cording</p>
-                        <p>HTML / CSS / JavaScript</p>
+                        <div class="skill-inner-item">
+                            <p>Coding</p>
+                        </div>
+                        <div class="skill-inner-item">
+                            <p>HTML / CSS / JavaScript</p>
+                        </div>
                     </div>
                 </div>
             </section>
         </main>
 
         <footer>
-            <div class="footer-item">
-                <div class="email">
-                    <p>contact</p>
-                    <a href="mailto:sirapuri@icloud.com">sirapuri@icloud.com</a>
+            <div class="footer-inner">
+                <div class="footer-item">
+                    
+                    <!-- ↓インスタ入れるかも -->
+                    <a href="インスタ入れるかも"></a>
+                    <ul class="nav-item pc-nav">
+                        <li>
+                            <a href="index.html" class="current">HOME</a>
+                        </li>
+                        <li>
+                            <a href="works.html">WORKS</a>
+                        </li>
+                        <li>
+                            <a href="about.html">ABOUT</a>
+                        </li>
+                    </ul>
                 </div>
-
-                <!-- ↓インスタ入れるかも -->
-                <a href="インスタ入れるかも"></a>
-
-                <ul class="nav-item pc-nav">
-                    <li>
-                        <a href="index.html">HOME</a>
-                    </li>
-                    <li>
-                        <a href="works.html">WORKS</a>
-                    </li>
-                    <li>
-                        <a href="about.html">ABOUT</a>
-                    </li>
-                </ul>
             </div>
-            <small>&copy; 2026　Yukino Goto</small>
+            <div class="small">
+                <a href="index.html">
+                    <h2>Goto Yukino</h2>
+                </a>
+                <div class="email">
+                        <p><img src="img/メール.png" alt="">CONTACT</p>
+                        <a href="mailto:sirapuri@icloud.com">sirapuri@icloud.com</a>
+                    </div>
+                <small>&copy; 2026　Yukino Goto - PORTFOLIO</small>
+                <p>♥</p>
+            </div>
         </footer>
     </body>
 </html>

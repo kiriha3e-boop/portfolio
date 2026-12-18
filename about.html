@@ -11,8 +11,13 @@
             href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&display=swap"
             rel="stylesheet"
         />
+        <link href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+
 
         <link rel="stylesheet" href="css/style.css" />
+        <link rel="icon" href="img/favicon.ico">
+
         <script src="js/script.js" defer></script>
     </head>
 
@@ -21,6 +26,7 @@
 
         <header class="sp-header">
             <!-- ↑スマホ用＝sp-header -->
+            <a class="top-link" href="index.html">GOTO YUKINO</a>
 
             <div class="hamuburger">
                 <span></span>
@@ -28,10 +34,10 @@
                 <span></span>
             </div>
             <nav class="sp-nav">
-                <ul class="nav-item">
+                <ul class="nav-item sp-nav-item">
                     <li><a href="index.html">HOME</a></li>
                     <li><a href="works.html">WORKS</a></li>
-                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="about.html" class="current">ABOUT</a></li>
                 </ul>
             </nav>
         </header>
@@ -47,7 +53,7 @@
                         <a href="works.html">WORKS</a>
                     </li>
                     <li>
-                        <a href="about.html">ABOUT</a>
+                        <a href="about.html" class="current">ABOUT</a>
                     </li>
                 </ul>
             </nav>
@@ -55,57 +61,50 @@
 
         <main>
             <section class="about-page">
-                <h2>About</h2>
+                <h2><img
+                        class="title-star"
+                        src="img/ただの星ドットグラデ.png"
+                        alt="###"
+                    />About</h2>
                 <section class="about-page-profile">
                     <div class="profile-box">
-                      
-                            <div class="profile-item">
-                                <img src="img/アセット 12.png" alt="###" />
-                            </div>
-                            <div class="profile-content">
-                                <p class="name-p">
-                                    後藤　雪乃<span>GOTO YUKINO</span>
-                                </p>
-                                <p class="profile-text">
-                                    Lorem ipsum dolor sit amet consectetur
-                                    adipisicing elit. Aspernatur, ipsam.
-                                    Voluptatum suscipit possimus, enim, et
-                                    deserunt velit eaque labore, molestiae
-                                    minima facilis cum. Ratione porro enim
-                                    itaque nihil soluta esse!
-                                </p>
-                            </div>
+                        <div class="profile-item">
+                            <img src="img/アセット 12.png" alt="###" />
                         </div>
-                  
+                        <div class="profile-content">
+                            <p class="name-p">
+                                後藤　雪乃<span>GOTO YUKINO</span>
+                            </p>
+                            <p class="profile-text">
+                                1997年生まれ、北海道出身。<br />
+                                卒業後、接客業や事務職を経験。
+                                <br />接客業ではお客様に寄り添った対応を、事務職では正確さや効率を意識した業務に従事してきました。<br />
+                                新しい分野への挑戦を機にWebデザインに興味を持ち、現在は職業訓練校でIllustrator・Photoshop・HTML・CSSなどを学んでいます。<br />
+                                これまでの経験を活かしながら、Webデザインやコーディングの知識・技術を深めています。
+                            </p>
+                        </div>
+                    </div>
                 </section>
 
                 <section class="about-page-skill">
-                        <h3>Skill</h3>
+                    <h3>Skill</h3>
                     <div class="about-page-skill-wrap">
-
                         <div class="skill-item">
                             <div class="skill-contents">
                                 <p class="skill-title">Design</p>
                                 <p>Illustrator / Photoshop</p>
                             </div>
                             <p class="skill-text">
-                                Lorem ipsum dolor sit amet consectetur adipisicing
-                                elit. Atque omnis dolor, tempore ab fugiat veritatis
-                                qui quam illum possimus quod obcaecati recusandae in
-                                excepturi quaerat architecto! Fugit enim quo
-                                incidunt.
+                                IllustratorやPhotoshopを使用したデザイン制作に取り組んでいます。<br>画像の加工や文字・図形を組み合わせた表現など、目的やイメージに合わせたデザインを心がけています。<br>また、配色やレイアウトにもこだわり、見やすく伝わりやすいデザインを目指しています。
                             </p>
                         </div>
                         <div class="skill-item">
                             <div class="skill-contents">
-                                <p class="skill-title">Cording</p>
+                                <p class="skill-title">Coding</p>
                                 <p>HTML / CSS / JavaScript</p>
                             </div>
                             <p class="skill-text">
-                                Lorem ipsum dolor sit amet consectetur adipisicing
-                                elit. Aliquam error ad ex, earum iste minus eveniet,
-                                labore, aperiam qui reiciendis deleniti dolorem?
-                                Tempora sint delectus, porro rem quaerat nobis quis.
+                                HTMLとCSSを使用したWebページの構築やスタイリングができます。<br>デザインを忠実に再現することを意識し、余白や文字の配置、画面幅に応じたレイアウトにも配慮して制作しています。<br>JavaScriptについても基礎を学びながら、Webサイトに動きを加える表現について理解を深めています。
                             </p>
                         </div>
                     </div>
@@ -117,37 +116,32 @@
                         <div class="strength-item">
                             <h4><span>01</span>Communication</h4>
                             <p class="strength-text">
-                                Lorem ipsum, dolor sit amet consectetur adipisicing
-                                elit. Et atque autem debitis accusamus at, ex rem
-                                eligendi. Nihil eligendi nemo laboriosam porro deleniti
-                                dicta molestiae suscipit libero. Ad, harum consequatur?
+                                <span>相手の立場に立ったコミュニケーション</span
+                                ><br />
+                                これまでの接客や事務の経験を通じて、相手の立場や状況に合わせた対応を大切にしてきました。 <br>ご要望を丁寧に汲み取り、安心してやり取りしていただけるコミュニケーションを心がけています。
                             </p>
                         </div>
                         <div class="strength-item">
                             <h4><span>02</span>Accuracy & Organization</h4>
                             <p class="strength-text">
-                                Lorem ipsum, dolor sit amet consectetur adipisicing
-                                elit. Et atque autem debitis accusamus at, ex rem
-                                eligendi. Nihil eligendi nemo laboriosam porro deleniti
-                                dicta molestiae suscipit libero. Ad, harum consequatur?
+                                <span>丁寧で正確な業務への取り組み</span><br />
+                                これまでの業務では、一つひとつの作業を丁寧に進め、正確さと効率を意識して取り組んできました。 <br>制作においても細かな部分まで確認し、最後まで責任を持って取り組みます。
                             </p>
                         </div>
                         <div class="strength-item">
                             <h4><span>03</span>Growth Mindset</h4>
                             <p class="strength-text">
-                                Lorem ipsum, dolor sit amet consectetur adipisicing
-                                elit. Et atque autem debitis accusamus at, ex rem
-                                eligendi. Nihil eligendi nemo laboriosam porro deleniti
-                                dicta molestiae suscipit libero. Ad, harum consequatur?
+                                <span>新しいことに挑戦し、学び続ける姿勢</span><br>
+                                新しい分野にも前向きに挑戦し、知識や技術を身につけることを大切にしています。 <br>現在もWebデザインについて日々学びを深めながら、より良いものを形にできるよう努めています。
                             </p>
                         </div>
                         <div class="in-my-work">
                             <p>IN MY WORK</p>
-                            <h4>強みを、ユーザーに伝わる表現へ。</h4>
+                            <h4>強みを、<br />ユーザーに伝わる表現へ。</h4>
                             <p>
                                 相手目線と丁寧さを活かし、見やすく、伝わりやすいデザインを目指しています。
                             </p>
-                       <a href="works.html">VIEW MY WORKS<span>↗</span></a>
+                            <a href="works.html">VIEW MY WORKS<span>↗</span></a>
                         </div>
                     </div>
                 </section>
@@ -217,28 +211,35 @@
         </main>
 
         <footer>
-            <div class="footer-item">
-                <div class="email">
-                    <p>contact</p>
-                    <a href="mailto:sirapuri@icloud.com">sirapuri@icloud.com</a>
+            <div class="footer-inner">
+                <div class="footer-item">
+                    
+                    <!-- ↓インスタ入れるかも -->
+                    <a href="インスタ入れるかも"></a>
+                    <ul class="nav-item pc-nav">
+                        <li>
+                            <a href="index.html">HOME</a>
+                        </li>
+                        <li>
+                            <a href="works.html">WORKS</a>
+                        </li>
+                        <li>
+                            <a href="about.html" class="current">ABOUT</a>
+                        </li>
+                    </ul>
                 </div>
-
-                <!-- ↓インスタ入れるかも -->
-                <a href="インスタ入れるかも"></a>
-
-                <ul class="nav-item pc-nav">
-                    <li>
-                        <a href="index.html">HOME</a>
-                    </li>
-                    <li>
-                        <a href="works.html">WORKS</a>
-                    </li>
-                    <li>
-                        <a href="about.html">ABOUT</a>
-                    </li>
-                </ul>
             </div>
-            <small>&copy; 2026　Yukino Goto</small>
+            <div class="small">
+                <a href="index.html">
+                    <h2>Goto Yukino</h2>
+                </a>
+                <div class="email">
+                        <p><img src="img/メール.png" alt="">CONTACT</p>
+                        <a href="mailto:sirapuri@icloud.com">sirapuri@icloud.com</a>
+                    </div>
+                <small>&copy; 2026　Yukino Goto - PORTFOLIO</small>
+                <p>♥</p>
+            </div>
         </footer>
     </body>
 </html>

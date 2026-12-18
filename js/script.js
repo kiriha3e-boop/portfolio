@@ -53,9 +53,9 @@ const container = document.getElementById("falling-items");
 
 // 使用する画像
 const images = [
-    "img/ほしドット-1.png",
-    "img/ほしドット-1.png",
-    "img/ほしドット-1.png"
+    "img/ただの星ドットグラデ.png",
+     "img/ただの星ドットグラデ.png",
+     "img/ただの星ドットグラデ.png"
 ];
 
 // 星やハートを作る関数
