@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>ポートフォリオ</title>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&display=swap"
+            rel="stylesheet"
+        />
+        <link
+            href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap"
+            rel="stylesheet"
+        />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+            rel="stylesheet"
+        />
+
+        <link rel="stylesheet" href="css/style.css" />
+        <link rel="icon" href="img/favicon.ico" />
+
+        <script src="js/script.js" defer></script>
+    </head>
+
+    <body>
+        <div id="falling-items"></div>
+
+        <header class="sp-header">
+            <!-- ↑スマホ用＝sp-header -->
+            <a class="top-link" href="index.html">GOTO YUKINO</a>
+
+            <div class="hamuburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <nav class="sp-nav">
+                <ul class="nav-item">
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="index.html#work">WORKS</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <header class="pc-header pc-header-sub">
+            <a class="top-link" href="index.html">GOTO YUKINO</a>
+            <nav class="pc-nav">
+                <ul class="nav-item">
+                    <li>
+                        <a href="index.html">HOME</a>
+                    </li>
+                    <li>
+                        <a href="index.html#work" class="current">WORKS</a>
+                    </li>
+                    <li>
+                        <a href="about.html">ABOUT</a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+
+        <main class="works-detail">
+            <!-- ページタイトル -->
+            <section class="detail-heading">
+                <p class="detail-en">WEB DESIGN / ORIGINAL WORK</p>
+                <h1>ポートフォリオサイト</h1>
+                <div class="work-tag">
+                    <p class="tag-b">自主制作</p>
+                    <p class="tag-w">WEBサイト</p>
+                </div>
+            </section>
+
+            <!-- メインビジュアル -->
+            <section class="detail-mainvisual">
+                <img
+                    src="img/work-portfolio01.webp"
+                    alt="ポートフォリオサイトのPC版とスマートフォン版のモックアップ"
+                />
+            </section>
+
+            <!-- 作品概要 -->
+            <section class="detail-section">
+                <p class="detail-en">ABOUT THE PROJECT</p>
+                <h2>作品について</h2>
+                <p>
+                    自身のWebデザインやグラフィック作品を紹介するポートフォリオサイトを制作しました。
+                    ターゲットは、採用担当者や企業の方を想定し、作品や自分の人柄が伝わるサイトを目指しました。
+                    ミントグリーンとクリーム色を基調に、星やモコモコの装飾を取り入れ、レトロでガーリーな世界観を表現しました。また、作品を見やすく整理し、詳細ページへスムーズに移動できる構成を工夫しました。
+                </p>
+            </section>
+
+            <!-- 制作情報 -->
+            <section class="detail-section">
+                <p class="detail-en">PROJECT INFO</p>
+                <h2>制作情報</h2>
+
+                <div class="detail-info">
+                    <div>
+                        <h3>制作期間</h3>
+                        <p>2026.12.7 - 2026.12.25（約3週間）</p>
+                    </div>
+
+                    <div>
+                        <h3>使用ツール</h3>
+                        <p>VS Code / ChatGPT /Illustrator / Photoshop</p>
+                    </div>
+
+                    <div>
+                        <h3>制作区分</h3>
+                        <p>自主制作</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 実際のサイト -->
+            <section class="detail-link">
+                <p class="detail-en">SITE URL</p>
+                <a
+                    href="https://kiriha3e-boop.github.io/portfolio/index.html"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    https://kiriha3e-boop.github.io/portfolio/index.html ↗
+                </a>
+            </section>
+
+            <section class="detail-screenshots">
+                <p class="detail-en">WEBSITE DESIGN</p>
+                <h2>サイトデザイン</h2>
+
+                <div class="screenshot-grid">
+                    <div class="screenshot-pc">
+                        <p>DESKTOP</p>
+                        <img
+                            src="img/portfolio-fullpage-pc.webp"
+                            alt="ポートフォリオサイトのPC版全ページ"
+                        />
+                    </div>
+
+                    <div class="screenshot-sp">
+                        <p>MOBILE</p>
+                        <img
+                            src="img/portfolio-fullpage-sp.webp"
+                            alt="ポートフォリオサイトのスマートフォン版全ページ"
+                        />
+                    </div>
+                </div>
+            </section>
+
+            <!-- その他の作品 -->
+
+            <!-- ほかの作品 -->
+            <section class="other-works">
+                <p class="detail-en">OTHER WORKS</p>
+                <h2>ほかの作品も見る</h2>
+
+                <div class="other-works-grid">
+                    <a href="works-cafe.html" class="other-work-item">
+                        <img src="img/works-cafe.webp" alt="カフェサイト" />
+                        <p>CAFE WEBSITE</p>
+                    </a>
+
+                    <a href="works-apparel.html" class="other-work-item">
+                        <img
+                            src="img/works-apparel.webp"
+                            alt="アパレル店のイベントポスター"
+                        />
+                        <p>APPAREL POSTER</p>
+                    </a>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="footer-inner">
+                <div class="footer-item">
+                    <!-- ↓インスタ入れるかも -->
+                    <a href="インスタ入れるかも"></a>
+                    <ul class="nav-item pc-nav">
+                        <li>
+                            <a href="index.html">HOME</a>
+                        </li>
+                        <li>
+                            <a href="index.html#work">WORKS</a>
+                        </li>
+                        <li>
+                            <a href="about.html">ABOUT</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="small">
+                <a href="index.html">
+                    <h2>Goto Yukino</h2>
+                </a>
+                <div class="email">
+                    <p><img src="img/メール.png" alt="" />CONTACT</p>
+                    <a href="mailto:sirapuri@icloud.com">sirapuri@icloud.com</a>
+                </div>
+                <small>&copy; 2026　Yukino Goto - PORTFOLIO</small>
+                <p>♥</p>
+            </div>
+        </footer>
+    </body>
+</html>

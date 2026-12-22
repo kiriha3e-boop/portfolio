@@ -53,9 +53,9 @@ const container = document.getElementById("falling-items");
 
 // 使用する画像
 const images = [
-    "img/ただの星ドットグラデ.png",
-     "img/ただの星ドットグラデ.png",
-     "img/ただの星ドットグラデ.png"
+    "img/dot-star.webp",
+     "img/dot-star.webp",
+     "img/dot-star.webp"
 ];
 
 // 星やハートを作る関数
@@ -92,3 +92,47 @@ function createFallingItem() {
 
 // 0.5秒ごとに画像を降らせる
 setInterval(createFallingItem, 500);
+
+
+
+/* ローディング画面 */
+
+const loader = document.getElementById("loader");
+const fill = document.getElementById("fill");
+const pct = document.getElementById("pct");
+
+if (!sessionStorage.getItem("visited")) {
+
+    const duration = 3500; // 読み込み演出の長さ（3.5秒）
+    const startTime = performance.now();
+
+    function updateLoading(now) {
+        const elapsed = now - startTime;
+        const progress = Math.min(elapsed / duration, 1);
+
+        // 最初ゆっくり、後半に向かって加速する
+        const easedProgress = Math.pow(progress, 3);
+
+        const percent = Math.floor(easedProgress * 100);
+
+        fill.style.width = percent + "%";
+        pct.textContent = percent + "%";
+
+        if (progress < 1) {
+            requestAnimationFrame(updateLoading);
+        } else {
+            fill.style.width = "100%";
+            pct.textContent = "100%";
+
+            setTimeout(() => {
+                loader.classList.add("done");
+                sessionStorage.setItem("visited", "true");
+            }, 500);
+        }
+    }
+
+    requestAnimationFrame(updateLoading);
+
+} else {
+    loader.style.display = "none";
+}

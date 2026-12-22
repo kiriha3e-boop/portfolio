@@ -11,16 +11,41 @@
             href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&display=swap"
             rel="stylesheet"
         />
-        <link href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap" rel="stylesheet">
-        <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
-
+        <link
+            href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap"
+            rel="stylesheet"
+        />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+            rel="stylesheet"
+        />
 
         <link rel="stylesheet" href="css/style.css" />
-        <link rel="icon" href="img/favicon.ico">
+        <link rel="icon" href="img/favicon.ico" />
         <script src="js/script.js" defer></script>
     </head>
 
     <body>
+
+<!-- ローディング画面 -->
+<div id="loader">
+    <div class="loader-inner">
+
+        <img src="img/dot-star.webp" alt="" class="loader-star">
+
+        <p class="loader-title">NOW LOADING...</p>
+
+
+        <div class="bar">
+            <div id="fill"></div>
+        </div>
+
+        <p id="pct">0%</p>
+
+    </div>
+</div>
+
+
         <div id="falling-items"></div>
 
         <header class="sp-header">
@@ -34,7 +59,7 @@
             <nav class="sp-nav">
                 <ul class="nav-item">
                     <li><a href="index.html" class="current">HOME</a></li>
-                    <li><a href="works.html">WORKS</a></li>
+                    <li><a href="#work">WORKS</a></li>
                     <li><a href="about.html">ABOUT</a></li>
                 </ul>
             </nav>
@@ -44,10 +69,10 @@
             <nav class="pc-nav">
                 <ul class="nav-item">
                     <li>
-                        <a href="index.html"class="current">HOME</a>
+                        <a href="index.html" class="current">HOME</a>
                     </li>
                     <li>
-                        <a href="works.html">WORKS</a>
+                        <a href="#work">WORKS</a>
                     </li>
                     <li>
                         <a href="about.html">ABOUT</a>
@@ -59,22 +84,22 @@
         <main>
             <div class="top-inner">
                 <img
-                    src="img/ぐらで2てすともこ.png"
-                    alt="###"
+                    src="img/fluffy-shape-01.webp"
+                    alt=""
                     class="white-shape shape-1"
                 />
 
                 <div class="shape-2-wrap">
                     <img
-                        src="img/モコモザイク-1.png"
-                        alt="###"
+                        src="img/fluffy-shape-02.webp"
+                        alt=""
                         class="white-shape shape-2"
                     />
                 </div>
 
                 <img
-                    src="img/ぐらで2てすともこ.png"
-                    alt="###"
+                    src="img/fluffy-shape-01.webp"
+                    alt=""
                     class="white-shape shape-3"
                 />
 
@@ -107,49 +132,87 @@
                 </div>
             </div>
 
-            <section class="work">
+            <section class="work" id="work">
                 <h2 class="section-title">
-                    <img
-                        class="title-star"
-                        src="img/ただの星ドットグラデ.png"
-                        alt="###"
-                    />
+                    <img class="title-star" src="img/dot-star.webp" alt="" />
                     Work
                 </h2>
+
                 <div class="work-box">
-                    <div class="work-item">
-                        <a href="works.html#cafe"
-                            ><div class="work-image">
-                                <img
-                                    src="img/新背景設定済はめ込み.jpg"
-                                    alt="カフェサイト" class="work-img"
-                                />
-                                <img src="img/暗新背景設定済はめ込み.jpg" alt=""  class="work-img-hover">
-                                
-                                </div
-                        ></a>
-                        <p class="tag-b">自主制作</p>
-                        <p class="tag-w">WEBサイト</p>
+                    <!-- カフェサイト -->
+                    <a href="works-cafe.html" class="work-item">
+                        <div class="work-image">
+                            <img
+                                src="img/works-cafe.webp"
+                                alt="カフェサイトのPC版とスマートフォン版のモックアップ"
+                                class="work-img"
+                            />
+                            <img
+                                src="img/works-cafe-hover.webp"
+                                alt=""
+                                class="work-img-hover"
+                            />
+                        </div>
+
+                        <div class="work-tag">
+                            <p class="tag-b">自主制作</p>
+                            <p class="tag-w">WEBサイト</p>
+                        </div>
 
                         <h3>カフェサイト</h3>
-                    </div>
-                    <div class="work-item">
-                        <a href="works.html#poster"
-                            ><div class="work-image">
-                                <img
-                                    src="img/ポスター.jpg"
-                                    alt="アパレル店のイベントポスター" class="work-img"
-                                />
-                                <img src="img/暗ポスター.jpg" alt=""  class="work-img-hover">
-                                
-                                
-                                
-                                </div></a>
-                        <p class="tag-b">自主制作</p>
-                        <p class="tag-w">ポスター</p>
+
+                        <p class="view-more">VIEW MORE ↗</p>
+                    </a>
+
+                    <!-- アパレルポスター -->
+                    <a href="works-apparel.html" class="work-item">
+                        <div class="work-image">
+                            <img
+                                src="img/works-apparel.webp"
+                                alt="架空のアパレルショップのイベント告知ポスター"
+                                class="work-img"
+                            />
+                            <img
+                                src="img/works-apparel-hover.webp"
+                                alt=""
+                                class="work-img-hover"
+                            />
+                        </div>
+
+                        <div class="work-tag">
+                            <p class="tag-b">自主制作</p>
+                            <p class="tag-w">ポスター</p>
+                        </div>
 
                         <h3>アパレル店のイベントポスター</h3>
-                    </div>
+
+                        <p class="view-more">VIEW MORE ↗</p>
+                    </a>
+
+                    <!-- ポートフォリオサイト -->
+                    <a href="works-portfolio.html" class="work-item">
+                        <div class="work-image">
+                            <img
+                                src="img/work-portfolio01.webp"
+                                alt="ポートフォリオサイト"
+                                class="work-img"
+                            />
+                            <img
+                                src="img/work-portfolio02.webp"
+                                alt=""
+                                class="work-img-hover"
+                            />
+                        </div>
+
+                        <div class="work-tag">
+                            <p class="tag-b">自主制作</p>
+                            <p class="tag-w">WEBサイト</p>
+                        </div>
+
+                        <h3>ポートフォリオサイト</h3>
+
+                        <p class="view-more">VIEW MORE ↗</p>
+                    </a>
                 </div>
             </section>
 
@@ -157,13 +220,13 @@
                 <h2 class="section-title">
                     <img
                         class="title-star"
-                        src="img/ただの星ドットグラデ.png"
-                        alt="###"
+                        src="img/dot-star.webp"
+                        alt=""
                     />About
                 </h2>
                 <div class="profile-box">
                     <div class="profile-item">
-                        <img src="img/アセット 12.png" alt="###" />
+                        <img src="img/アセット 12.png" alt="仮のプロフィール" />
                     </div>
                     <div class="profile-item">
                         <div class="profile-content">
@@ -172,9 +235,10 @@
                                 後藤　雪乃<span>GOTO YUKINO</span>
                             </p>
                             <p class="profile-text">
-                                北海道生まれ。<br> 卒業後、接客業や事務職に従事。<br>
+                                北海道生まれ。<br />
+                                卒業後、接客業や事務職に従事。<br />
                                 さまざまな業務を経験する中で、丁寧さや相手の立場に立って考えることを大切にしてきました。
-                                <br>新しい分野への挑戦を機にWebデザインに興味を持ち、現在学習に取り組んでいます。
+                                <br />新しい分野への挑戦を機にWebデザインに興味を持ち、現在学習に取り組んでいます。
                             </p>
                             <a href="about.html">VIEW MORE…</a>
                         </div>
@@ -186,8 +250,8 @@
                 <h2 class="section-title">
                     <img
                         class="title-star"
-                        src="img/ただの星ドットグラデ.png"
-                        alt="###"
+                        src="img/dot-star.webp"
+                        alt=""
                     />skill
                 </h2>
                 <div class="skill-box">
@@ -215,7 +279,6 @@
         <footer>
             <div class="footer-inner">
                 <div class="footer-item">
-                    
                     <!-- ↓インスタ入れるかも -->
                     <a href="インスタ入れるかも"></a>
                     <ul class="nav-item pc-nav">
@@ -223,7 +286,7 @@
                             <a href="index.html" class="current">HOME</a>
                         </li>
                         <li>
-                            <a href="works.html">WORKS</a>
+                            <a href="#work">WORKS</a>
                         </li>
                         <li>
                             <a href="about.html">ABOUT</a>
@@ -236,9 +299,9 @@
                     <h2>Goto Yukino</h2>
                 </a>
                 <div class="email">
-                        <p><img src="img/メール.png" alt="">CONTACT</p>
-                        <a href="mailto:sirapuri@icloud.com">sirapuri@icloud.com</a>
-                    </div>
+                    <p><img src="img/メール.png" alt="" />CONTACT</p>
+                    <a href="mailto:sirapuri@icloud.com">sirapuri@icloud.com</a>
+                </div>
                 <small>&copy; 2026　Yukino Goto - PORTFOLIO</small>
                 <p>♥</p>
             </div>
