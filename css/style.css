@@ -343,6 +343,8 @@ footer {
 .shape-2 {
     width: 100%;
     height: auto;
+    left: -250px;
+    top: -100px;
     animation: rotate-shape 40s linear infinite;
 }
 
@@ -350,7 +352,7 @@ footer {
 .shape-3 {
     width: 400px;
     top: 350px;
-    right: -100px;
+    right: 50px;
     animation-duration: 35s;
 }
 
@@ -678,7 +680,43 @@ footer img {
     vertical-align: bottom;
     width: 25px;
 }
+.small {
+    padding: 30px 0;
+    background-color: #6b3220;
+    position: relative;
+}
 
+.footer-cat {
+    position: absolute;
+    width: 55px;
+    bottom: 100%;
+    left: 15%;
+    margin: 0;
+    z-index: 3;
+    display: grid;
+}
+
+.footer-cat img {
+    width: 100%;
+    height: auto;
+    margin: 0;
+    grid-area: 1 / 1;
+}
+
+.cat-blink {
+    opacity: 0;
+    animation: cat-blink 3.5s infinite;
+}
+
+@keyframes cat-blink {
+    0%, 94%, 100% {
+        opacity: 0;
+    }
+
+    96%, 98% {
+        opacity: 1;
+    }
+}
 /* WORKSページ↓↓↓///////////////////////////////////////////// */
 
 .work-page {
